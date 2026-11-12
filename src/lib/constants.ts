@@ -25,6 +25,13 @@ export const COMPANY = {
     region: "Auvergne-Rhône-Alpes",
     country: "FR",
   },
+  // Coordonnées de l'adresse (Base Adresse Nationale, correspondance au numéro)
+  geo: { latitude: 45.695666, longitude: 3.858609 },
+  // Fiche Google Business Profile (identifiant Knowledge Graph /g/1tj_4lg2)
+  googleBusiness: {
+    share: "https://share.google/1SK7kBViZo8fBxjDP",
+    kg: "https://www.google.com/search?kgmid=/g/1tj_4lg2",
+  },
   phone: "04 77 24 86 07",
   phoneRaw: "+33477248607",
   email: "boisduhautforez@outlook.fr",

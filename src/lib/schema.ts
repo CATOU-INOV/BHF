@@ -23,6 +23,9 @@ export function localBusinessSchema() {
     foundingDate: String(COMPANY.foundingYear),
     numberOfEmployees: { "@type": "QuantitativeValue", value: COMPANY.employees },
     address: postalAddress,
+    geo: { "@type": "GeoCoordinates", latitude: COMPANY.geo.latitude, longitude: COMPANY.geo.longitude },
+    hasMap: COMPANY.googleBusiness.share,
+    sameAs: [COMPANY.googleBusiness.kg],
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: COMPANY.hours.schema.days,
