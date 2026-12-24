@@ -6,14 +6,14 @@ import { COMPANY, DOCUMENTS } from "@/lib/constants";
 import { breadcrumbSchema, graphSchema, webPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Documentation — catalogue et déclarations de performance",
+  title: "Documentation — catalogue, déclarations de performance, attestations",
   description:
-    "Téléchargez le catalogue 2025 de la scierie Bois du Haut Forez et les déclarations de performance (marquage CE, C18 à C30) de nos bois de structure.",
+    "Téléchargez le catalogue 2025 de la scierie Bois du Haut Forez, les déclarations de performance (marquage CE, C18 à C30) de nos bois de structure et l'attestation de conformité PPWR des bois d'emballage.",
   alternates: { canonical: "/documentation" },
 };
 
 const schema = graphSchema(
-  webPageSchema({ name: "Documentation", description: "Catalogue et déclarations de performance.", url: `${COMPANY.url}/documentation` }),
+  webPageSchema({ name: "Documentation", description: "Catalogue, déclarations de performance et attestation de conformité des bois d'emballage.", url: `${COMPANY.url}/documentation` }),
   breadcrumbSchema([
     { name: "Accueil", url: COMPANY.url },
     { name: "Documentation", url: `${COMPANY.url}/documentation` },
@@ -30,6 +30,11 @@ const DOCS = [
     ...DOCUMENTS.dop,
     title: "Déclarations de performance",
     text: "Déclarations de performance des bois de structure à section rectangulaire marqués CE, classes C18, C24, C27 et C30.",
+  },
+  {
+    ...DOCUMENTS.emballages,
+    title: "Attestation bois d'emballage",
+    text: "Attestation de conformité fournisseur pour nos bois sciés destinés à la fabrication d'emballages (sapin, épicéa, Douglas), selon le règlement (UE) 2025/40 (PPWR).",
   },
 ];
 

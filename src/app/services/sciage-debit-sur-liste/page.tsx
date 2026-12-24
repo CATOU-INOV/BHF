@@ -48,7 +48,7 @@ export default function SciageDebitSurListePage() {
       slug="sciage-debit-sur-liste"
       h1="Sciage et débit sur liste"
       intro="Votre chantier a ses propres cotes. Nous scions les résineux des Monts du Forez aux sections et longueurs exactes de votre liste, de 3 à 9,20 m et jusqu'à 420 × 420 mm, sans minimum de commande."
-      heroImage={{ src: "/images/parc-grumes-foret.jpg", alt: "Parc à grumes de la scierie Bois du Haut Forez au pied de la forêt" }}
+      heroImage={{ src: "/images/parc-grumes-scierie.jpg", alt: "Parc à grumes et ligne de sciage de la scierie Bois du Haut Forez, au pied des forêts de Chalmazel" }}
       facts={[
         { label: "Longueurs", value: "3 à 9,20 m" },
         { label: "Essences", value: "Douglas, épicéa, mélèze, sapin" },

@@ -55,6 +55,11 @@ export const DOCUMENTS = {
     label: "Déclarations de performance 2025",
     size: "PDF",
   },
+  emballages: {
+    href: "/documents/attestation-conformite-emballages-ppwr.pdf",
+    label: "Attestation de conformité bois d'emballage (PPWR)",
+    size: "PDF",
+  },
 } as const;
 
 export const ESSENCES = [
